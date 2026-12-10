@@ -13,7 +13,8 @@
       "highlights": [
         "Managed day-to-day operations and achieved about a 60% profit margin.",
         "Forecast demand and coordinated procurement across vendors, keeping inventory waste near zero."
-      ]
+      ],
+      "location": "Mumbai"
     },
     {
       "slug": "nj-group",
@@ -28,8 +29,11 @@
       "url": "https://www.linkedin.com/in/nemil-doshi-08b6272b7/",
       "highlights": [
         "Assessed investment needs through conversations with prospective clients.",
-        "Used targeted outreach and personalized follow-up to convert qualified prospects."
-      ]
+        "Used targeted outreach and personalized follow-up to convert qualified prospects.",
+        "Recorded the highest lead generation in Mumbai for the investment weekend, with approximately 62% of total seats.",
+        "Developed skills in financial analysis, budgeting and forecasting alongside client development."
+      ],
+      "location": "Mumbai"
     },
     {
       "slug": "household-research",
@@ -43,7 +47,8 @@
       "highlights": [
         "Used analysis of variance (ANOVA) to examine the survey findings.",
         "Reviewed 20 studies to put the primary research in context."
-      ]
+      ],
+      "year": "Sept–Oct 2025"
     },
     {
       "slug": "falcon-labs",
@@ -57,7 +62,8 @@
       "highlights": [
         "Synthesized findings from seven public data sources.",
         "Identified nine or more operational pain points to inform the go-to-market strategy."
-      ]
+      ],
+      "year": "March 2025"
     },
     {
       "slug": "retail-summit",
@@ -82,6 +88,33 @@
       "color": "#a35bb6",
       "result": "I volunteered at Masters’ Union HYROX Delhi while studying Sports Management & Gaming.",
       "url": "https://support.hyrox.com/?country=IN&event=delhi__24._jul._-_26._jul._2026&hasEvents=1"
+    },
+    {
+      "slug": "dropshipping-business",
+      "short": "Dropshipping business",
+      "org": "Masters’ Union team venture",
+      "role": "Team venture",
+      "type": "Entrepreneurship & operations",
+      "result": "A team dropshipping venture generated ₹1 lakh in revenue in two months.",
+      "highlights": [
+        "Worked with a team on customer needs, orders, returns and day-to-day operations."
+      ],
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523942640539795456/",
+      "proof_label": "Read the venture story"
+    },
+    {
+      "slug": "tabzero",
+      "short": "Tabzero",
+      "org": "Personal product project",
+      "role": "Builder",
+      "type": "Product experiment",
+      "result": "Built a browser-productivity project using Antigravity, with a live website.",
+      "highlights": [
+        "Framed the problem of browser clutter and preserving browsing context."
+      ],
+      "url": "https://tabzero.online/",
+      "proof_label": "Explore Tabzero",
+      "source_post": "https://www.linkedin.com/feed/update/urn:li:activity:7527199922509647872/"
     }
   ],
   "linkedin": "https://www.linkedin.com/in/nemil-doshi-08b6272b7/",
@@ -94,7 +127,7 @@
     ],
     [
       "BBA, Finance",
-      "Shantilal K. Somaiya",
+      "Shantilal K. Somaiya · Somaiya Vidyavihar University",
       "2023–2026 · CGPA 8.12/10 · Business Club member"
     ]
   ],
@@ -105,7 +138,13 @@
     "Financial modeling",
     "Excel pivot tables, advanced functions and dashboards",
     "PowerPoint",
-    "Canva"
+    "Canva",
+    "Financial analysis",
+    "Budgeting",
+    "Forecasting",
+    "Financial accounting",
+    "Microsoft Power BI",
+    "Tally Prime"
   ],
   "certifications": [
     [
@@ -150,5 +189,75 @@
       "Kho-Kho team captain",
       "Led a 10-player team to an inter-school win and finished runner-up at district level."
     ]
+  ],
+  "certification_details": [
+    {
+      "year": "2025",
+      "score": "86.5%",
+      "learning": "Accounting principles, financial statements and business finance."
+    },
+    {
+      "year": "2025",
+      "score": "96%",
+      "learning": "Advanced Excel formulas, functions, dashboards and analytical tools."
+    },
+    {
+      "year": "2025",
+      "score": "",
+      "learning": "AI-supported Excel tasks, productivity and data workflows."
+    },
+    {
+      "year": "2025",
+      "score": "93.75%",
+      "learning": "AI concepts, applications and business implications."
+    },
+    {
+      "year": "2025",
+      "score": "87.5%",
+      "learning": "Applying Excel to analyse and visualise data."
+    },
+    {
+      "year": "2025",
+      "score": "79.6%",
+      "learning": "Excel-based data interpretation, reporting and decision support."
+    },
+    {
+      "year": "2025",
+      "score": "Grade A",
+      "learning": "SEO, social media, content and email marketing, and digital campaigns."
+    }
+  ],
+  "profile": {
+    "photo": "portrait.png",
+    "headline": "Business operations, growth & analysis",
+    "location": "Gurugram, India"
+  },
+  "content_sources": {
+    "resume": "Nemil-Doshi-Resume.pdf",
+    "linkedin": "https://www.linkedin.com/in/nemil-doshi-08b6272b7/",
+    "reviewed": "2026-12-10",
+    "nj_role_confirmation": "User confirmed Business Development Executive · May–July 2025 on 10 December 2026.",
+    "photo_status": "Original LinkedIn profile portrait downloaded after user-approved sign-in.",
+    "live_profile_reviewed": "2026-12-10"
+  },
+  "writing": [
+    {
+      "topic": "Squad strategy",
+      "title": "Balancing pace and finishing power",
+      "summary": "How a pace-bowling decision affects overseas-player slots, batting balance and finishing options.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535935259666870273/"
+    },
+    {
+      "topic": "Tactical analysis",
+      "title": "Reading the field, not just the score",
+      "summary": "Examining bowling length, field placement and boundary prevention in the 2023 World Cup final.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529374286877196288/"
+    },
+    {
+      "topic": "Sports management",
+      "title": "Player availability and the cricket calendar",
+      "summary": "Thinking through the trade-offs between franchise planning, international cricket and player well-being.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534085258921615360/"
+    }
   ]
 }
