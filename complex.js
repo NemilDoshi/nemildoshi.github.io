@@ -27,6 +27,9 @@
       stage.style.setProperty('--bat-lift',`${(36-p*72).toFixed(1)}deg`);
       stage.style.setProperty('--copy-y',`${(-p*95).toFixed(1)}px`);
       stage.style.setProperty('--copy-opacity',clamp(1-p*1.5).toFixed(3));
+      stage.style.setProperty('--portrait-opacity',(1-clamp(p/.62)).toFixed(3));
+      stage.style.setProperty('--portrait-y',`${(-p*65).toFixed(1)}px`);
+      stage.style.setProperty('--portrait-angle',`${(-2+p*6).toFixed(2)}deg`);
       stage.style.setProperty('--sun-y',`${(-p*110).toFixed(1)}px`);
       stage.style.setProperty('--sticker-scale',(1-p*.45).toFixed(3));
     }

@@ -129,6 +129,8 @@ if(typeof module!=='undefined'&&module.exports)module.exports=PerformanceClock;
       animatedY=mix(animatedY,y,1-Math.exp(-dt/64));
     }
     const handoff=smooth((animatedY-heroTravel*.65)/(vh*.80));
+    // Introduce the guide after the portrait clears, without taking over scrolling.
+    guide.style.opacity=smooth(handoff/.55).toFixed(3);
     const routeY=animatedY+vh*.70;
     const candidate=bounds.find(g=>routeY>g.artTop+g.artHeight*.70&&routeY<g.artTop+g.artHeight*.98&&g.artTop-y<vh&&g.artTop+g.artHeight-y>100);
     const nearby=bounds.filter(g=>routeY>g.artTop+g.artHeight*.35&&routeY<g.artTop+g.artHeight*1.30).map(g=>g.id);
